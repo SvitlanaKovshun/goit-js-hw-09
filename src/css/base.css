@@ -19,7 +19,8 @@
 body {
   display: flex;
   flex-direction: column;
-  min-width: 100vw;
+  padding-left: 156px;
+  padding-right: 156px;
   min-height: 100vh;
   margin: 0;
 }
